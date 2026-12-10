@@ -90,7 +90,7 @@ nav {
 }
 h1 {
     font-size: clamp(48px,6.8vw,88px);
-    letter-spacing: -5px;
+    letter-spacing: -0.04em;
     line-height: 1.04;
     margin: 24px 0;
 }
@@ -245,6 +245,20 @@ h3 {
     font-size: 14px;
     font-weight: 600;
 }
+.card-links {
+    margin-top: auto;
+    padding-top: 20px;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+.card-links a {
+    margin-top: 0;
+    padding-top: 0;
+}
+.card-links .demo-link {
+    color: var(--accent);
+}
 .role {
     display: grid;
     grid-template-columns: 220px 1fr;
@@ -371,12 +385,7 @@ footer .wrap {
   </a>
   <header>
    <nav aria-label="Main navigation" class="wrap">
-    <a class="mark" href="#">
-     keyvan
-     <span>
-      .
-     </span>
-    </a>
+    <a class="mark" href="#">keyvan<span>.</span></a>
     <div class="navlinks">
      <a href="#about">
       About
@@ -416,7 +425,7 @@ footer .wrap {
       <a class="button primary" href="#projects">
        Explore my work &nearrow;
       </a>
-      <a class="button" href="https://github.com/KeyvanAghaie">
+      <a class="button" href="https://github.com/KeyvanAghaie" target="_blank" rel="noopener noreferrer">
        GitHub &nearrow;
       </a>
      </div>
@@ -428,7 +437,7 @@ footer .wrap {
        Keyvan Aghaie
       </strong>
       <span>
-       Yerevan, Armenia
+       Yerevan, Armenia &middot; GMT+4
       </span>
      </p>
     </div>
@@ -509,10 +518,19 @@ footer .wrap {
        RabbitMQ
       </span>
       <span>
-       AWS / Azure
+       Next.js
+      </span>
+      <span>
+       Redis
       </span>
       <span>
        Docker
+      </span>
+      <span>
+       OpenTelemetry
+      </span>
+      <span>
+       LLMOps
       </span>
       <span>
        AI Engineering
@@ -521,7 +539,7 @@ footer .wrap {
        RAG
       </span>
       <span>
-       AI Agent
+       AI Agents
       </span>
       <span>
        AWS
@@ -545,14 +563,14 @@ footer .wrap {
        Code you can explore.
       </h2>
      </div>
-     <a href="https://github.com/KeyvanAghaie?tab=repositories">
+     <a href="https://github.com/KeyvanAghaie?tab=repositories" target="_blank" rel="noopener noreferrer">
       All repositories &nearrow;
      </a>
     </div>
     <div class="grid">
      <article class="card">
       <div class="tag">
-       PYTHON / AI Engineering
+       PYTHON / LLMOPS / OPENTELEMETRY
       </div>
       <h3>
        ReleaseGuard-SDK
@@ -560,47 +578,85 @@ footer .wrap {
       <p>
        Every call, accounted for. Lightweight Python instrumentation for LLM applications: nested traces, latency, token usage and estimated cost, with explicit privacy boundaries.
       </p>
-      <a href="https://github.com/KeyvanAghaie/ReleaseGuard-SDK">
+      <div class="card-links">
+       <a class="demo-link" href="https://release-guard-sdk-two.vercel.app/" target="_blank" rel="noopener noreferrer">
+        Live demo &nearrow;
+       </a>
+       <a href="https://github.com/KeyvanAghaie/ReleaseGuard-SDK" target="_blank" rel="noopener noreferrer">
+        Explore repository &nearrow;
+       </a>
+      </div>
+     </article>
+     <article class="card">
+      <div class="tag">
+       PYTHON / RAG / EVALUATION
+      </div>
+      <h3>
+       ReleaseGuard-Eval
+      </h3>
+      <p>
+       Measure retrieval before you ship. A small, reproducible RAG retrieval evaluation framework comparing a sparse character TF-IDF vector baseline, BM25 and a hybrid rank-fusion reranker.
+      </p>
+      <a href="https://github.com/KeyvanAghaie/ReleaseGuard-Eval" target="_blank" rel="noopener noreferrer">
        Explore repository &nearrow;
       </a>
      </article>
      <article class="card">
       <div class="tag">
-       Python / AI Engineering
+       PYTHON / GITHUB ACTIONS / LLMOPS
       </div>
       <h3>
-       Release Guard Eval
+       ReleaseGuard-Action
       </h3>
       <p>
-       Measure retrieval before you ship. A small, reproducible RAG retrieval evaluation framework comparing a sparse character TF-IDF vector baseline, BM25 and a hybrid rank-fusion reranker.
+       Make AI quality regressions fail CI for the right reason. Composite GitHub Action and CLI gating evaluation runs on quality drops, cost spikes, and p95 latency regressions.
       </p>
-      <a href="https://github.com/KeyvanAghaie/ReleaseGuard-Eval">
+      <a href="https://github.com/KeyvanAghaie/ReleaseGuard-Action" target="_blank" rel="noopener noreferrer">
        Explore repository &nearrow;
       </a>
      </article>
-
-     
-<article class="card">
-  <div class="tag">
-    NEXT.JS / TYPESCRIPT / MYSQL
-  </div>
-
-  <h3>
-    Return Merchandise Authorization Portal
-  </h3>
-
-  <p>
-    A web-based RMA management system for handling product returns,
-    repair requests, and request status tracking, with role-based
-    access control (RBAC) and structured workflows for customers
-    and internal teams.
-  </p>
-
-  <a href="https://github.com/KeyvanAghaie/Return-Merchandise-Authorization-Portal">
-    Explore repository &nearrow;
-  </a>
-</article>
-
+     <article class="card">
+      <div class="tag">
+       PYTHON / RESILIENCE / LLMOPS
+      </div>
+      <h3>
+       ReleaseGuard-Reliability
+      </h3>
+      <p>
+       Keep provider failures from becoming user failures. Resilience primitives for LLM APIs including circuit breakers, bounded retries with jitter, rate limiting, and fallback routing.
+      </p>
+      <a href="https://github.com/KeyvanAghaie/ReleaseGuard-Reliability" target="_blank" rel="noopener noreferrer">
+       Explore repository &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <div class="tag">
+       C# / .NET / CQRS &amp; DDD
+      </div>
+      <h3>
+       CleanArchitecture-DotNet
+      </h3>
+      <p>
+       Enterprise .NET Clean Architecture reference implementation demonstrating modular backend boundaries, CQRS, Domain-Driven Design, and maintainable service layering.
+      </p>
+      <a href="https://github.com/KeyvanAghaie/CleanArchitecture-DotNet" target="_blank" rel="noopener noreferrer">
+       Explore repository &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <div class="tag">
+       NEXT.JS / TYPESCRIPT / MYSQL
+      </div>
+      <h3>
+       Return Merchandise Authorization Portal
+      </h3>
+      <p>
+       A web-based RMA management system for handling product returns, repair requests, and request status tracking, with role-based access control (RBAC) and structured workflows for customers and internal teams.
+      </p>
+      <a href="https://github.com/KeyvanAghaie/Return-Merchandise-Authorization-Portal" target="_blank" rel="noopener noreferrer">
+       Explore repository &nearrow;
+      </a>
+     </article>
     </div>
    </section>
    <section id="experience">
@@ -626,7 +682,7 @@ footer .wrap {
        Australia &middot; Remote
       </p>
       <p>
-       Enterprise RAG pipelines processing 80,000+ vector embeddings; document search reduced from 20 minutes to under 4 seconds.
+       Led a 5&ndash;9 developer team building .NET 8/Azure services and an internal RAG AI assistant over 80,000+ document embeddings, cutting analyst research time from 20 minutes to under 4 seconds and LLM token costs by 35%.
       </p>
      </div>
     </article>
@@ -687,13 +743,13 @@ footer .wrap {
      Let's build something useful.
     </h2>
     <p>
-     AI applications, distributed systems, and the interfaces that bring them together.
+     AI applications, .NET distributed systems, and full-stack interfaces &mdash; available for EMEA &amp; Worldwide Remote (B2B / EOR).
     </p>
     <div class="actions">
      <a class="button primary" href="mailto:keyvank1aghaie@gmail.com">
       Say hello &nearrow;
      </a>
-     <a class="button" href="https://www.linkedin.com/in/keyvan-aghaie/">
+     <a class="button" href="https://www.linkedin.com/in/keyvan-aghaie/" target="_blank" rel="noopener noreferrer">
       LinkedIn &nearrow;
      </a>
     </div>
@@ -704,7 +760,7 @@ footer .wrap {
     <span>
      &copy; 2026 Keyvan Aghaie
     </span>
-    <a href="https://github.com/KeyvanAghaie">
+    <a href="https://github.com/KeyvanAghaie" target="_blank" rel="noopener noreferrer">
      Find me on GitHub &nearrow;
     </a>
    </div>
